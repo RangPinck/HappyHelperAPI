@@ -1,0 +1,11 @@
+@HappyHelperAPI_HostAddress = http://localhost:5200
+
+GET {{HappyHelperAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{HappyHelperAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
